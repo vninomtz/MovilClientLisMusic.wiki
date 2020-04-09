@@ -1,7 +1,7 @@
-Welcome to the MovilClientLisMusic wiki!
+# Welcome to the MovilClientLisMusic wiki!
 
-Team:
+## Team:
 
-# Gonzalez Heredia Alan
-# Gumesindo Trujillo Irving Iván
-# Niño Martinez Victor Manuel
+### Gonzalez Heredia Alan
+###  Gumesindo Trujillo Irving Iván
+###  Niño Martinez Victor Manuel
