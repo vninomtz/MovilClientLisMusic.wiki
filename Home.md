@@ -2,6 +2,6 @@
 
 ## Team:
 
-### Gonzalez Heredia Alan
+### González Heredia Alan
 ###  Gumesindo Trujillo Irving Iván
 ###  Niño Martinez Victor Manuel
