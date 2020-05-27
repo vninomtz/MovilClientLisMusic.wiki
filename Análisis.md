@@ -28,3 +28,7 @@
 - **RF11**.- El sistema debe manejar calidad de audio entre velocidades de 48 Kbps y 320 Kbps siendo 256 Kbps el promedio estándar, las cuales se clasifican en: baja, media, alta y automática.
 - **RF12**.- El sistema debe tener la capacidad de descargar música y poderla escuchar sin conexión.
 - **RF13**.- El sistema debe tener la opción de registro por medio de Facebook
+
+> Para mayor información ingresar al siguiente enlace
+
+[LisMusicDocumentoDESER.docx](https://1drv.ms/w/s!AuMWR4nyOCJdmQE94ZFXoDazYVD9?e=GUUAeB)
