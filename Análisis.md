@@ -1,4 +1,4 @@
-# Welcome to the MovilClientLisMusic wiki!
+# Cliente móvil del sistema de streaming de música _**LisMusic**_
 
 ## Requerimientos Funcionales
 
@@ -20,3 +20,11 @@
 - **RF19.-** El sistema debe permitir modificar las listas de producción.
 - **RF20.-** El sistema debe permitir crear una biblioteca personal a partir de canciones que se encuentren en línea.
 - **RF21**.- El sistema debe permitir al consumidor crear una Biblioteca propia creada a partir de canciones que se encuentra en el dispositivo que ejecuta la aplicación.
+
+### Back-end
+
+- **RF01.-** El sistema debe manejar tipo de subscripción
+- **RF08**.- El sistema debe almacenar un historial de las canciones reproducidas por el consumidor de música,
+- **RF11**.- El sistema debe manejar calidad de audio entre velocidades de 48 Kbps y 320 Kbps siendo 256 Kbps el promedio estándar, las cuales se clasifican en: baja, media, alta y automática.
+- **RF12**.- El sistema debe tener la capacidad de descargar música y poderla escuchar sin conexión.
+- **RF13**.- El sistema debe tener la opción de registro por medio de Facebook
