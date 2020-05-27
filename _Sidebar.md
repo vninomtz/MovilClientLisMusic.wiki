@@ -8,5 +8,5 @@
 * [Diseño del sistema](https://github.com/NinoVictor/MovilClientLisMusic/wiki/Diseño)
 
 **Arquitectura**
-* [Diagrama de despliegue](https://github.com/NinoVictor/MovilClientLisMusic/wiki/Diagrama-de-despliegue)
+* [Despliegue](https://github.com/NinoVictor/MovilClientLisMusic/wiki/Diagrama-de-despliegue)
 * [Especificación del Backend](https://github.com/NinoVictor/MovilClientLisMusic/wiki/Backend)
