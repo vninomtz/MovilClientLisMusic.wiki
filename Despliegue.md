@@ -2,3 +2,5 @@
 
 
 ## Justificación
+
+El diagrama de despliegue corresponde a nuestra aplicación de LisMusic, tenemos dos nodos clientes para los cuales estará funcionando, el móvil y el de escritorio, el host está levantado en una red de contenedores Docker, el contenedor Server CUD hace referencia a la base de datos, donde está almacenada y recibe las peticiones del writer, el contenedor nombrado como Server R es la replicación de la base de datos, a este contenedor se le harán solamente las peticiones de lectura,  el container Alpaine Linux con el servicio reader se encargará de procesar todas las peticiones de lectura, por ejemplo, mostrar playlist, álbumes, artistas etc. El contenedor Alpine Linux Streaming es el encargado de la subida y descarga de los tracks, cuenta con una comunicación al componente Writer, debido a que se encarga de avisarle cuando una canción ya se encuentra guardada correctamente para cambiar su estado a disponible y los usuarios puedan escucharla. 
