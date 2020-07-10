@@ -1,4 +1,4 @@
-[[https://github.com/NinoVictor/MovilClientLisMusic/blob/master/Design/Artefacts/deployment.png]]
+[[https://github.com/NinoVictor/MovilClientLisMusic/blob/master/Design/Artefacts/deployment.jpeg]]
 
 
 ## Justificación
