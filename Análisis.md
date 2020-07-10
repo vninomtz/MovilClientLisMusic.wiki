@@ -1,5 +1,9 @@
 # Cliente móvil del sistema de streaming de música _**LisMusic**_
 
+> Documentación en el siguiente enlace
+
+[LisMusicDocumentoDESER.docx](https://1drv.ms/w/s!AuMWR4nyOCJdmQE94ZFXoDazYVD9?e=GUUAeB)
+
 ## Requerimientos Funcionales
 
 ### Front-end
@@ -29,6 +33,3 @@
 - **RF12**.- El sistema debe tener la capacidad de descargar música y poderla escuchar sin conexión.
 - **RF13**.- El sistema debe tener la opción de registro por medio de Facebook
 
-> Para mayor información ingresar al siguiente enlace
-
-[LisMusicDocumentoDESER.docx](https://1drv.ms/w/s!AuMWR4nyOCJdmQE94ZFXoDazYVD9?e=GUUAeB)
