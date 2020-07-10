@@ -9,6 +9,5 @@
 
 
 **Arquitectura**
-* [Despliegue](https://github.com/NinoVictor/MovilClientLisMusic/blob/master/Design/Artefacts/deployment.png)
-* Justificación
+* [Despliegue](https://github.com/NinoVictor/MovilClientLisMusic/blob/master/Design/Artefacts/deployment.png) ()
 * [Especificación del Backend](https://github.com/NinoVictor/MovilClientLisMusic/wiki/Backend)
